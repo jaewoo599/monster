@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>그림 전달 게임 선생님 화면</title>
+<meta name="description" content="그림 전달 게임의 조 배정과 진행 관리">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.wrap{display:grid;gap:18px}.acts{display:flex;flex-wrap:wrap;gap:8px}.acts button.main{background:var(--deep);color:var(--on)}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;align-items:center}.big .code{font:400 clamp(44px,9vw,76px)/1 Jua,sans-serif;letter-spacing:.08em}
+.qr{background:#fff;padding:10px;border-radius:12px;max-width:260px}.qr svg{display:block;width:100%;height:auto}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;align-items:start}.card{background:#fff;color:#2a1033;border-radius:12px;padding:16px;display:grid;gap:10px}.card button{background:#2a103314;color:#2a1033;font-size:15px;min-height:44px;padding:6px 12px}
+.card ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}.card li{display:flex;justify-content:space-between;gap:8px;align-items:center}.off{opacity:.45}.card svg{display:block;width:100%;border-radius:8px}
+label.c{display:flex;gap:10px;align-items:center;min-height:44px}label.c input{width:22px;height:22px}
+</style></head><body><main class="wrap" id="app"></main><div id="toast" role="status" hidden></div>
+<script src="../config.js"></script><script src="qrcode.js"></script><script src="common.js"></script><script src="teacher.js"></script></body></html>

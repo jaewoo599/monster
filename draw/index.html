@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>그림 전달 게임</title>
+<meta name="description" content="다섯 명이 각자 휴대폰으로 하는 그림 맞히기 게임">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="home"><div class="wrap hero"><div style="display:grid;gap:16px"><h1>그림 전달 게임</h1>
+<p>다섯 명이 한 조예요. 한 명이 제시어를 알려주면 한 명이 그리고, 세 명이 맞혀요. 누가 누구인지는 닉네임으로만 보여요.</p>
+<form id="enter" style="display:grid;gap:12px;margin-top:6px">
+<div id="cbox"><label class="l" for="code">입장 코드</label><input type="text" id="code" maxlength="6" autocomplete="off" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:.2em;font-size:22px"></div>
+<div><label class="l" for="nick">내 닉네임</label><div class="row"><input type="text" id="nick" maxlength="8" autocomplete="off"><button type="button" id="dice">다시 뽑기</button></div><p style="font-size:14px;margin-top:4px">이름은 쓰지 않아요. 친구들에게는 이 닉네임만 보여요.</p></div>
+<div id="tbox" hidden><label class="l" for="tag">선생님 확인용 번호</label><input type="text" id="tag" maxlength="10" autocomplete="off" placeholder="예: 3반 12번"><p style="font-size:14px;margin-top:4px">선생님에게만 보여요.</p></div>
+<button class="go" id="in" type="submit">입장하기</button><button type="button" id="back" hidden></button></form></div>
+<div class="scene" id="scene"></div></div></main>
+<main id="play" class="game" hidden><div id="view" style="display:grid;gap:14px"></div></main>
+<div id="toast" role="status" hidden></div>
+<script src="../config.js"></script><script src="common.js"></script><script src="game.js"></script></body></html>
