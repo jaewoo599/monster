@@ -4,7 +4,7 @@
 <meta name="description" content="그림 전달 게임의 조 배정과 진행 관리">
 <meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <style>
 .wrap{display:grid;gap:18px}.acts{display:flex;flex-wrap:wrap;gap:8px}.acts button.main{background:var(--deep);color:var(--on)}
 .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;align-items:center}.big .code{font:400 clamp(44px,9vw,76px)/1 Jua,sans-serif;letter-spacing:.08em}
@@ -12,5 +12,8 @@
 .rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;align-items:start}.card{background:#fff;color:#2a1033;border-radius:12px;padding:16px;display:grid;gap:10px}.card button{background:#2a103314;color:#2a1033;font-size:15px;min-height:44px;padding:6px 12px}
 .card ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}.card li{display:flex;justify-content:space-between;gap:8px;align-items:center}.off{opacity:.45}.card svg{display:block;width:100%;border-radius:8px}
 label.c{display:flex;gap:10px;align-items:center;min-height:44px}label.c input{width:22px;height:22px}
+.cls{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}.qc{background:#fff;color:#2a1033;border-radius:12px;padding:20px;display:grid;gap:6px;justify-items:center;text-align:center}.qc h2{font-size:44px}.qc .qr{padding:0;width:100%;max-width:220px}.qc .cd{font:400 34px/1 Jua,sans-serif;letter-spacing:.08em}.qc .ad{font-size:13px;overflow-wrap:anywhere}.qc button{background:#2a37c9;color:#fff;margin-top:8px;font-size:16px}
+@page{margin:14mm}@media print{.np,#toast{display:none!important}body{background:#fff}.wrap{padding:0;max-width:none;display:block}.qs{display:block}.qc{break-after:page;break-inside:avoid;padding:0;gap:14px;min-height:240mm;align-content:center;border-radius:0}.qc:last-child{break-after:auto}.qc h2{font-size:96px}.qc .nm{font-size:26px}.qc .qr{max-width:120mm}.qc .cd{font-size:64px}.qc .ad{font-size:18px}}
 </style></head><body><main class="wrap" id="app"></main><div id="toast" role="status" hidden></div>
-<script src="../config.js"></script><script src="qrcode.js"></script><script src="common.js"></script><script src="teacher.js"></script></body></html>
+<script src="../config.js"></script><script src="qrcode.js"></script><script src="common.js?v=2"></script><script src="teacher.js?v=2"></script></body></html>

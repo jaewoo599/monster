@@ -4,10 +4,11 @@
 <meta name="description" content="다섯 명이 각자 휴대폰으로 하는 그림 맞히기 게임">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head><body>
 <main id="home"><div class="wrap hero"><div style="display:grid;gap:16px"><h1>그림 전달 게임</h1>
 <p>다섯 명이 한 조예요. 한 명이 제시어를 알려주면 한 명이 그리고, 세 명이 맞혀요. 누가 누구인지는 닉네임으로만 보여요.</p>
+<p id="ev" hidden style="font:400 26px/1.2 Jua,sans-serif;background:#ffd23f;color:#2a1033;padding:10px 16px;border-radius:12px;justify-self:start"></p>
 <form id="enter" style="display:grid;gap:12px;margin-top:6px">
 <div id="cbox"><label class="l" for="code">입장 코드</label><input type="text" id="code" maxlength="6" autocomplete="off" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:.2em;font-size:22px"></div>
 <div><label class="l" for="nick">내 닉네임</label><div class="row"><input type="text" id="nick" maxlength="8" autocomplete="off"><button type="button" id="dice">다시 뽑기</button></div><p style="font-size:14px;margin-top:4px">이름은 쓰지 않아요. 친구들에게는 이 닉네임만 보여요.</p></div>
@@ -16,4 +17,4 @@
 <div class="scene" id="scene"></div></div></main>
 <main id="play" class="game" hidden><div id="view" style="display:grid;gap:14px"></div></main>
 <div id="toast" role="status" hidden></div>
-<script src="../config.js"></script><script src="common.js"></script><script src="game.js"></script></body></html>
+<script src="../config.js"></script><script src="common.js?v=2"></script><script src="game.js?v=2"></script></body></html>

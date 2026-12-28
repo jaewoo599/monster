@@ -106,7 +106,7 @@ function pad(){
 }
 
 const codeOk=c=>/^[A-HJ-KM-NP-Z2-9]{6}$/.test(c),hashCode=()=>{const c=location.hash.slice(1).toUpperCase();return codeOk(c)?c:''};
-async function info(c){if(infoAsk[c])return infoAsk[c];const x=await rpc('draw_info',{e:c},2);if(x.none)throw Object.assign(new Error('none'),{code:'none'});$('tbox').hidden=!x.ask;return infoAsk[c]=x}
+async function info(c){if(infoAsk[c])return infoAsk[c];const x=await rpc('draw_info',{e:c},2);if(x.none)throw Object.assign(new Error('none'),{code:'none'});$('tbox').hidden=!x.ask;$('ev').textContent=x.title||'';$('ev').hidden=!x.title;return infoAsk[c]=x}
 function home(){$('home').hidden=false;$('play').hidden=true;const h=hashCode();$('cbox').hidden=!!h;if(h)$('code').value=h;if(!$('nick').value)$('nick').value=nick();
  if(h)info(h).catch(e=>{if(e.code=='none')$('cbox').hidden=false;say(e)});
  const l=get(localStorage,'draw-last'),b=$('back');b.hidden=!(l&&(!h||h==l.e));if(!b.hidden){b.textContent=`${l.nick} 닉네임으로 이어서 하기`;b.onclick=()=>{keepMe(l);fresh();poll()}}}
